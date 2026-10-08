@@ -1,0 +1,51 @@
+{
+	"items": [
+		{
+			"id": "dQw4w9WgXcQ",
+			"snippet": {
+				"publishedAt": "2024-01-02T03:04:05Z",
+				"title": "First video",
+				"description": "Line one\nline two\n\nSecond para with back\\slash",
+				"thumbnails": {
+					"high": {
+						"url": "https://i.ytimg.com/vi/dQw4w9WgXcQ/hqdefault.jpg"
+					},
+					"maxres": {
+						"url": "https://i.ytimg.com/vi/dQw4w9WgXcQ/maxresdefault.jpg"
+					}
+				},
+				"tags": [
+					"Alpha",
+					"beta",
+					"ALPHA",
+					"gamma",
+					"delta",
+					"epsilon"
+				]
+			},
+			"contentDetails": {
+				"duration": "PT1H2M3S"
+			},
+			"statistics": {
+				"viewCount": "1234567",
+				"likeCount": "10"
+			}
+		},
+		{
+			"id": "abcdefghijk",
+			"snippet": {
+				"publishedAt": "2024-02-03T04:05:06Z",
+				"title": "Second",
+				"description": "",
+				"thumbnails": {
+					"high": {
+						"url": "https://i.ytimg.com/vi/abcdefghijk/hqdefault.jpg"
+					}
+				}
+			},
+			"contentDetails": {
+				"duration": "PT45S"
+			}
+		}
+	]
+}

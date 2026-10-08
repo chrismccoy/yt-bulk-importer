@@ -1,0 +1,7 @@
+{
+	"prevPageToken": "PREV1",
+	"items": [
+		{ "contentDetails": { "videoId": "deletedvid0" } },
+		{ "contentDetails": { "videoId": "abcdefghijk" } }
+	]
+}

@@ -1,0 +1,7 @@
+{
+	"nextPageToken": "NEXT1",
+	"items": [
+		{ "id": { "kind": "youtube#video", "videoId": "dQw4w9WgXcQ" } },
+		{ "id": { "kind": "youtube#video", "videoId": "abcdefghijk" } }
+	]
+}
